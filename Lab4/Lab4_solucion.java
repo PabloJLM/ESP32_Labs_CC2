@@ -11,7 +11,7 @@ public class Lab4_solucion {
 
     public static void main(String[] args) throws IOException {
 
-        String nombrePuerto = "COM3";
+        String nombrePuerto = "COM6";
 
         SerialPort puerto = SerialPort.getCommPort(nombrePuerto);
         puerto.setComPortParameters(115200, 8, 1, SerialPort.NO_PARITY);

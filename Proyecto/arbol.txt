@@ -18,4 +18,6 @@ P|Tiene patas?
 P|es de pantano?
 A|cocodrilo
 A|Lagarto
+P|es insecto?
+A|gusano
 A|Serpiente
